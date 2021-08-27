@@ -1,0 +1,3 @@
+Welcome to the Atividade02 wiki!
+
+Atividade da disciplina de programação do ISD sobre o sistema do lokomat que é um exoesqueleto de alta tecnologia que pode se prender a um paciente imobilizado por danos no sistema nervoso e fazê-lo andar sobre uma esteira. As respostas do corpo à repetição dos movimentos controlados pelo robô são interpretadas pela equipe médica e terapêutica que supervisiona o paciente. Ao longo de várias sessões, o movimento reproduzido é tão semelhante à marcha natural que áreas do cérebro associadas aos processos fisiológicos do caminhar são estimuladas. Assim, o aparelho literalmente reensina o corpo a marchar.  
